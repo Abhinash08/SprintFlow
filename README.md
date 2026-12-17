@@ -28,10 +28,10 @@ A full-stack project management platform featuring collaborative workspaces, rol
 ## UI Previews
 
 ### Kanban Board & Task Workflow
-![SprintFlow Kanban Board](screenshots/kanban_board.png)
+![SprintFlow Kanban Board](docs/images/kanban_board.png)
 
 ### Workspace Members & Role-Based Access
-![SprintFlow Workspace Roles](screenshots/workspace_roles.png)
+![SprintFlow Workspace Roles](docs/images/workspace_roles.png)
 
 ---
 
@@ -61,8 +61,9 @@ SprintFlow/
 │
 ├── docker/                   # Dockerfiles & Compose configuration
 ├── .github/workflows/        # CI/CD pipeline definitions
-├── screenshots/              # UI previews
+├── docs/images/              # UI preview screenshots
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
